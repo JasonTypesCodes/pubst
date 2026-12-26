@@ -1,3 +1,12 @@
+## v0.8.2 - Dec 26 2026
+
+  + **Pubst is no longer maintained.**  This is the final release.  It only updates documentation and package metadata; the library code is unchanged from v0.8.1.
+
+## v0.8.1 - Oct 30 2026
+
+  + Updates development dependencies.  No changes to the library code.
+  + Adds Node 26 to the CI matrix.
+
 ## v0.8.0 - Sep 20 2026
 
 ### Breaking Changes
