@@ -1,5 +1,7 @@
 # AGENTS.md – Pubst
 
+**This project is discontinued.**  v0.8.2 is the final release; do not add features or cut new releases.
+
 Pubst is a slightly opinionated pub/sub library for JavaScript, written in TypeScript.  ESM module, Apache 2.0 licensed.  Node 22.  Source is compiled: `dist/` holds the published JavaScript, declarations and source maps, and is what `main`/`exports` point at.
 
 ## Key Commands

@@ -1,7 +1,7 @@
 {
   "name": "pubst",
-  "version": "0.8.1",
-  "description": "A slightly opinionated pub/sub event emitter for JavaScript.",
+  "version": "0.8.2",
+  "description": "[DEPRECATED] A slightly opinionated pub/sub event emitter for JavaScript.",
   "main": "./dist/Pubst.js",
   "module": "./dist/Pubst.js",
   "types": "./dist/Pubst.d.ts",

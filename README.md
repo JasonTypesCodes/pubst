@@ -1,6 +1,6 @@
 # Pubst
 
-[![Verify](https://github.com/JasonTypesCodes/pubst/actions/workflows/verify.yml/badge.svg)](https://github.com/JasonTypesCodes/pubst/actions/workflows/verify.yml)
+> **Pubst is no longer maintained.**  It will receive no further releases, including security fixes.  Existing versions remain available on npm under the Apache 2.0 license.
 
 Pubst is a slightly opinionated pub/sub library for JavaScript.
 
